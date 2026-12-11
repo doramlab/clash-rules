@@ -14,7 +14,6 @@ proxy-providers:
     interval: 43200
     # 匹配地区代码、旗帜和全称；排除订阅说明，EMBY 仅供专用组。
     filter: '(?i)^(?!\s*(?:支持AI|剩余流量|距离下次重置|套餐到期|客服)).*(?:(?:🇭🇰|香港|Hong[ -]?Kong|(?:^|[^A-Z])HK(?:$|[^A-Z]))|(?:🇯🇵|日本|Japan|(?:^|[^A-Z])JP(?:$|[^A-Z]))|(?:🇸🇬|新加坡|Singapore|(?:^|[^A-Z])SG(?:$|[^A-Z]))|(?:🇺🇸|美国|美國|United[ -]?States|(?:^|[^A-Z])US(?:$|[^A-Z]))|EMBY)'
-    exclude-filter: '3x'
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
